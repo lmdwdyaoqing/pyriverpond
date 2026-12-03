@@ -29,18 +29,36 @@ void square_value() {
     (void)square;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
 extern "C" int lunar_orbit();
-extern "C" void serene_boulder();
-extern "C" void vivid_lantern();
-extern "C" void eager_boulder();
+extern "C" void still_boulder();
+extern "C" void cobalt_lantern();
+extern "C" void gentle_delta();
+extern "C" void misty_hollow();
 
 int main() {
     count_zeros();
     divisor_count();
     sum_range();
     square_value();
-    serene_boulder();
-    vivid_lantern();
-    eager_boulder();
+    max_of_two();
+    sum_odds();
+    still_boulder();
+    cobalt_lantern();
+    gentle_delta();
+    misty_hollow();
     return lunar_orbit();
 }
